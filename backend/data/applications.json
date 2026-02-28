@@ -1,0 +1,206 @@
+{
+  "applications": [
+    {
+      "jobId": "linkedin-1-1761767075938",
+      "jobTitle": "Senior Software Engineer",
+      "company": "Wayne Enterprises",
+      "applicant": {
+        "name": "Demo User",
+        "email": "demo@example.com"
+      },
+      "createdAt": "2025-10-29T19:50:17.511Z",
+      "followupPlan": []
+    },
+    {
+      "jobId": "indeed-2-1761767075938",
+      "jobTitle": "Backend Node.js Developer",
+      "company": "Globex",
+      "applicant": {
+        "name": "Demo User",
+        "email": "demo@example.com"
+      },
+      "createdAt": "2025-10-29T19:50:21.782Z",
+      "followupPlan": []
+    },
+    {
+      "jobId": "indeed-1-1761769800361",
+      "jobTitle": "Software Engineer (Remote)",
+      "company": "Acme Corp",
+      "applicant": {
+        "name": "Demo User",
+        "email": "demo@example.com",
+        "roles": [
+          "software engineer"
+        ],
+        "skills": [
+          "node",
+          "react",
+          "typescript"
+        ],
+        "locationPreferences": [
+          "remote"
+        ],
+        "remotePreferred": true,
+        "salaryMin": null,
+        "salaryMax": null,
+        "resumePath": null,
+        "summary": "Full-stack engineer interested in backend APIs and distributed systems."
+      },
+      "status": "applied",
+      "createdAt": "2025-10-29T20:47:00.082Z",
+      "notes": [],
+      "tasks": [],
+      "followupPlan": []
+    },
+    {
+      "jobId": "indeed-2-1761769800361",
+      "jobTitle": "Backend Node.js Developer",
+      "company": "Globex",
+      "applicant": {
+        "name": "Demo User",
+        "email": "demo@example.com",
+        "roles": [
+          "software engineer"
+        ],
+        "skills": [
+          "node",
+          "react",
+          "typescript"
+        ],
+        "locationPreferences": [
+          "remote"
+        ],
+        "remotePreferred": true,
+        "salaryMin": null,
+        "salaryMax": null,
+        "resumePath": null,
+        "summary": "Full-stack engineer interested in backend APIs and distributed systems."
+      },
+      "status": "applied",
+      "createdAt": "2025-10-29T20:58:06.253Z",
+      "notes": [],
+      "tasks": [],
+      "followupPlan": []
+    },
+    {
+      "jobId": "indeed-1-1771722000959",
+      "jobTitle": "Software Engineer (Remote)",
+      "company": "Acme Corp",
+      "applicant": {
+        "name": "Demo User",
+        "email": "demo@example.com",
+        "roles": [
+          "software engineer"
+        ],
+        "skills": [
+          "node",
+          "react",
+          "typescript"
+        ],
+        "locationPreferences": [
+          "remote"
+        ],
+        "remotePreferred": true,
+        "salaryMin": null,
+        "salaryMax": null,
+        "resumePath": null,
+        "summary": "Full-stack engineer interested in backend APIs and distributed systems."
+      },
+      "status": "applied",
+      "createdAt": "2026-02-22T01:37:11.360Z",
+      "notes": [],
+      "tasks": [],
+      "followupPlan": []
+    },
+    {
+      "jobId": "gov-1-1771734601168",
+      "jobTitle": "Junior Civil Engineer",
+      "company": "City Public Works",
+      "applicant": {
+        "name": "Demo User",
+        "email": "demo@example.com",
+        "roles": [
+          "software engineer"
+        ],
+        "skills": [
+          "node",
+          "react",
+          "typescript"
+        ],
+        "locationPreferences": [
+          "remote"
+        ],
+        "remotePreferred": true,
+        "salaryMin": null,
+        "salaryMax": null,
+        "resumePath": null,
+        "summary": "Full-stack engineer interested in backend APIs and distributed systems."
+      },
+      "status": "applied",
+      "createdAt": "2026-02-22T04:44:34.403Z",
+      "notes": [],
+      "tasks": [],
+      "followupPlan": []
+    },
+    {
+      "jobId": "indeed-2-1771734600972",
+      "jobTitle": "Backend Node.js Developer",
+      "company": "Globex",
+      "applicant": {
+        "name": "Demo User",
+        "email": "demo@example.com",
+        "roles": [
+          "software engineer"
+        ],
+        "skills": [
+          "node",
+          "react",
+          "typescript"
+        ],
+        "locationPreferences": [
+          "remote"
+        ],
+        "remotePreferred": true,
+        "salaryMin": null,
+        "salaryMax": null,
+        "resumePath": null,
+        "summary": "Full-stack engineer interested in backend APIs and distributed systems."
+      },
+      "status": "applied",
+      "createdAt": "2026-02-22T04:51:56.960Z",
+      "notes": [],
+      "tasks": [],
+      "followupPlan": []
+    },
+    {
+      "jobId": "indeed-2-1771734600972",
+      "jobTitle": "Backend Node.js Developer",
+      "company": "Globex",
+      "applicant": {
+        "name": "Demo User",
+        "email": "demo@example.com",
+        "roles": [
+          "software engineer"
+        ],
+        "skills": [
+          "node",
+          "react",
+          "typescript"
+        ],
+        "locationPreferences": [
+          "remote"
+        ],
+        "remotePreferred": true,
+        "salaryMin": null,
+        "salaryMax": null,
+        "resumePath": null,
+        "summary": "Full-stack engineer interested in backend APIs and distributed systems."
+      },
+      "status": "applied",
+      "createdAt": "2026-02-22T04:51:59.598Z",
+      "notes": [],
+      "tasks": [],
+      "followupPlan": []
+    }
+  ]
+}

@@ -1,0 +1,49 @@
+{
+  "jobs": [
+    {
+      "id": "indeed-1-1771842600522",
+      "title": "Software Engineer (Remote)",
+      "company": "Acme Corp",
+      "location": "Remote",
+      "source": "indeed",
+      "url": "https://www.indeed.com/viewjob?jk=sample1",
+      "description": "Build modern web apps; Node.js + React.",
+      "remote": true,
+      "publishedAt": "2026-02-23T10:30:00.522Z"
+    },
+    {
+      "id": "indeed-2-1771842600522",
+      "title": "Backend Node.js Developer",
+      "company": "Globex",
+      "location": "Austin, TX",
+      "source": "indeed",
+      "url": "https://www.indeed.com/viewjob?jk=sample2",
+      "description": "API development, microservices.",
+      "remote": false,
+      "publishedAt": "2026-02-23T10:30:00.522Z"
+    },
+    {
+      "id": "linkedin-1-1771842600522",
+      "title": "Senior Software Engineer",
+      "company": "Wayne Enterprises",
+      "location": "Remote",
+      "source": "linkedin",
+      "url": "https://www.linkedin.com/jobs/view/sample1",
+      "description": "Distributed systems, Go/Node.js.",
+      "remote": true,
+      "publishedAt": "2026-02-23T10:30:00.522Z"
+    },
+    {
+      "id": "gov-1-1771842600625",
+      "title": "Junior Civil Engineer",
+      "company": "City Public Works",
+      "location": "Citywide",
+      "source": "gov",
+      "url": "https://www.gov.example/jobs/1",
+      "description": "Public infrastructure projects.",
+      "remote": false,
+      "publishedAt": "2026-02-23T10:30:00.625Z"
+    }
+  ],
+  "refreshedAt": "2026-02-23T10:30:00.626Z"
+}

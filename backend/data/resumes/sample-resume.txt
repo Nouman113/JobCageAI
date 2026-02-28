@@ -1,0 +1,18 @@
+Alice Candidate
+alice@example.com  +1-555-0101
+
+Summary
+Frontend specialist with 5+ years building React dashboards and Node APIs.
+
+Skills
+React, Node.js, TypeScript, REST, AWS, GraphQL
+
+Experience
+Frontend Engineer  Acme Corp
+20222024
+ Built dashboards in React
+ Led performance optimizations
+
+Software Engineer  Globex
+20202022
+ Developed Node APIs and AWS pipelines

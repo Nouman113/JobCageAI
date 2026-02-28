@@ -1,0 +1,11 @@
+{
+  "roles": [],
+  "skills": [],
+  "locationPreferences": [
+    "remote"
+  ],
+  "remotePreferred": true,
+  "salaryMin": null,
+  "salaryMax": null,
+  "resumePath": null
+}

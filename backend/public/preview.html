@@ -1,0 +1,50 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="utf-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1" />
+    <title>JobCageAI — Developer Preview</title>
+    <style>
+      body { font-family: system-ui, -apple-system, Segoe UI, Roboto, Arial, sans-serif; margin: 0; padding: 24px; background: #0b1020; color: #e6f1ff; }
+      a { color: #38bdf8; }
+      .wrap { max-width: 900px; margin: 0 auto; }
+      .card { background: #121a38; border: 1px solid rgba(255,255,255,0.08); border-radius: 12px; padding: 16px; margin-bottom: 16px; }
+      h1 { margin-top: 0; }
+      code { background: rgba(255,255,255,0.08); padding: 2px 6px; border-radius: 6px; }
+      ul { line-height: 1.7; }
+    </style>
+  </head>
+  <body>
+    <div class="wrap">
+      <h1>Developer Preview</h1>
+      <p>This page exposes useful links and endpoints for local testing. For the polished marketing page, go to <a href="/">the landing page</a>.</p>
+
+      <div class="card">
+        <h3>Static Frontend</h3>
+        <ul>
+          <li>Flutter web dev server (if running): <code>http://localhost:5174/</code></li>
+          <li>Backend static root: <a href="/">/</a></li>
+        </ul>
+      </div>
+
+      <div class="card">
+        <h3>Key API endpoints</h3>
+        <ul>
+          <li>Jobs: <a href="/api/jobs">/api/jobs</a></li>
+          <li>Applications: <a href="/api/applications">/api/applications</a></li>
+          <li>Resume overlay (POST): <code>/api/resume/overlay</code></li>
+          <li>Resume download (GET): <code>/api/resume/download/:filename</code></li>
+          <li>Saved searches: <a href="/api/saved-searches">/api/saved-searches</a></li>
+        </ul>
+        <p>Note: Some routes require authentication headers when JWT is enabled.</p>
+      </div>
+
+      <div class="card">
+        <h3>Data directory</h3>
+        <p>Backend persists to <code>backend/data</code> (jobs, applications, resumes, saved searches, audit log).</p>
+      </div>
+
+      <p><a href="/">← Back to Landing</a></p>
+    </div>
+  </body>
+</html>

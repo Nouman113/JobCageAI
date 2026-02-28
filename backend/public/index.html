@@ -1,0 +1,347 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="utf-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1" />
+    <title>JobCageAI — Services</title>
+    <meta name="description" content="Professional services to streamline job search, resume tailoring, and application tracking." />
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700;800&display=swap" rel="stylesheet">
+    <style>
+      :root {
+        --bg: #0b1020;
+        --bg-soft: #0f1630;
+        --surface: #121a38;
+        --surface-2: #0d152e;
+        --text: #e6f1ff;
+        --text-dim: #a8b2d1;
+        --brand: #14b8a6; /* teal */
+        --brand-2: #38bdf8; /* sky */
+        --accent: #a78bfa; /* violet */
+        --danger: #ef4444;
+        --ok: #10b981;
+        --radius: 14px;
+        --shadow: 0 10px 30px rgba(20, 184, 166, 0.15);
+        --shadow-soft: 0 14px 42px rgba(56, 189, 248, 0.12);
+        --gap: clamp(20px, 4vw, 36px);
+      }
+      * { box-sizing: border-box; }
+      html, body { margin: 0; padding: 0; background: var(--bg); color: var(--text); font-family: Inter, system-ui, -apple-system, Segoe UI, Roboto, Arial, sans-serif; }
+      a { color: var(--brand-2); text-decoration: none; }
+      img { max-width: 100%; display: block; }
+      header.nav {
+        position: sticky; top: 0; z-index: 50; backdrop-filter: saturate(1.2) blur(10px);
+        background: linear-gradient(180deg, rgba(18,26,56,0.75), rgba(18,26,56,0.45)); border-bottom: 1px solid rgba(255,255,255,0.06);
+      }
+      .nav-inner { display: flex; align-items: center; justify-content: space-between; max-width: 1100px; margin: 0 auto; padding: 14px var(--gap); }
+      .brand { display: flex; align-items: center; gap: 10px; font-weight: 700; }
+      .brand .logo { width: 36px; height: 36px; border-radius: 12px; background: linear-gradient(135deg, var(--brand), var(--accent)); box-shadow: var(--shadow); }
+      .nav-links { display: flex; gap: 18px; align-items: center; }
+      .nav-links a { color: var(--text-dim); font-weight: 500; }
+      .cta { background: linear-gradient(135deg, var(--brand), var(--brand-2)); color: #03131c; font-weight: 700; padding: 10px 16px; border-radius: 999px; box-shadow: var(--shadow-soft); }
+      .hero { position: relative; overflow: hidden; }
+      .gradient { position: absolute; inset: -40% -10% auto -10%; height: 80vh; background: radial-gradient(1200px 500px at 20% 0%, rgba(56,189,248,0.18) 0%, rgba(20,184,166,0.12) 30%, transparent 70%); pointer-events: none; }
+      .hero-inner { max-width: 1100px; margin: 0 auto; padding: calc(var(--gap) * 1.5) var(--gap) calc(var(--gap) * 1.2); display: grid; grid-template-columns: 1.1fr 0.9fr; gap: var(--gap); align-items: center; }
+      .hero h1 { font-size: clamp(28px, 4.2vw, 48px); line-height: 1.08; margin: 0 0 12px; }
+      .hero p { color: var(--text-dim); font-size: clamp(16px, 2.4vw, 18px); }
+      .hero .actions { display: flex; gap: 12px; margin-top: 16px; }
+      .button { display: inline-flex; align-items: center; gap: 10px; padding: 12px 18px; border-radius: 12px; border: 1px solid rgba(255,255,255,0.08); background: var(--surface); color: var(--text); }
+      .button.primary { background: linear-gradient(135deg, var(--brand), var(--brand-2)); color: #081218; border: none; box-shadow: var(--shadow); }
+      .pill { display: inline-flex; align-items: center; gap: 8px; background: rgba(56,189,248,0.14); color: #d8f4ff; border: 1px solid rgba(56,189,248,0.26); padding: 6px 10px; border-radius: 999px; font-size: 13px; }
+      .card { background: linear-gradient(180deg, var(--surface), var(--surface-2)); border: 1px solid rgba(255,255,255,0.06); border-radius: var(--radius); padding: 18px; box-shadow: var(--shadow-soft); }
+      .section { max-width: 1100px; margin: 0 auto; padding: calc(var(--gap) * 1.2) var(--gap); }
+      .section h2 { font-size: clamp(22px, 3.4vw, 34px); margin: 0 0 8px; }
+      .section p.sub { color: var(--text-dim); margin-top: 4px; }
+      .grid { display: grid; gap: var(--gap); }
+      .grid.cols-3 { grid-template-columns: repeat(3, 1fr); }
+      .grid.cols-2 { grid-template-columns: repeat(2, 1fr); }
+      .service .icon { width: 44px; height: 44px; border-radius: 12px; display: grid; place-items: center; background: rgba(20,184,166,0.18); border: 1px solid rgba(20,184,166,0.30); }
+      .service h3 { margin: 8px 0 6px; font-size: 18px; }
+      .feature-list { display: grid; gap: 10px; }
+      .feature { display: flex; gap: 10px; align-items: flex-start; }
+      .feature svg { min-width: 18px; }
+      .testimonials .quote { font-style: italic; color: var(--text); }
+      .avatar { width: 40px; height: 40px; border-radius: 50%; background: linear-gradient(135deg, #334155, #1e293b); border: 1px solid rgba(255,255,255,0.08); }
+      .pricing .price { font-size: 36px; font-weight: 800; }
+      .faq details { background: var(--surface-2); border: 1px solid rgba(255,255,255,0.06); border-radius: 12px; padding: 12px 16px; }
+      .faq summary { cursor: pointer; font-weight: 600; }
+      .footer { border-top: 1px solid rgba(255,255,255,0.06); margin-top: calc(var(--gap) * 1.2); background: linear-gradient(180deg, var(--surface-2), var(--bg-soft)); }
+      .footer-inner { max-width: 1100px; margin: 0 auto; padding: var(--gap); display: grid; gap: var(--gap); grid-template-columns: 1.2fr 0.8fr 0.8fr; }
+      .social { display: flex; gap: 12px; }
+      .notice { font-size: 13px; color: var(--text-dim); }
+      .top { position: fixed; right: 16px; bottom: 16px; padding: 10px 12px; border-radius: 999px; background: var(--surface); border: 1px solid rgba(255,255,255,0.08); color: var(--text); box-shadow: var(--shadow); }
+      @media (max-width: 980px) {
+        .hero-inner { grid-template-columns: 1fr; }
+        .grid.cols-3 { grid-template-columns: 1fr; }
+        .grid.cols-2 { grid-template-columns: 1fr; }
+        .footer-inner { grid-template-columns: 1fr; }
+        .nav-links { display: none; }
+      }
+    </style>
+  </head>
+  <body>
+    <header class="nav">
+      <div class="nav-inner">
+        <div class="brand">
+          <div class="logo"></div>
+          <div>JobCageAI</div>
+        </div>
+        <nav class="nav-links">
+          <a href="#services">Services</a>
+          <a href="#features">Features</a>
+          <a href="#process">Process</a>
+          <a href="#pricing">Pricing</a>
+          <a href="#faq">FAQ</a>
+          <a href="#contact" class="cta">Contact</a>
+        </nav>
+      </div>
+    </header>
+
+    <section class="hero">
+      <div class="gradient"></div>
+      <div class="hero-inner">
+        <div>
+          <span class="pill">Smart career services • Human + AI</span>
+          <h1>Standout resumes, curated jobs, and a smoother way to apply.</h1>
+          <p>We help you tailor resumes for every role, prioritize the best opportunities, and track applications with confidence.</p>
+          <div class="actions">
+            <a class="button primary" href="#contact">Start a project</a>
+            <a class="button" href="/preview.html" title="Developer preview">See live preview</a>
+          </div>
+        </div>
+        <div class="card">
+          <h3 style="margin:0 0 8px">What you get</h3>
+          <div class="feature-list">
+            <div class="feature">
+              <svg width="18" height="18" viewBox="0 0 24 24" fill="none"><path d="M20 6L9 17l-5-5" stroke="var(--ok)" stroke-width="2" stroke-linecap="round"/></svg>
+              <div>
+                <strong>Resume Tailoring</strong>
+                <div class="sub">Overlay polished headings and adapt content for each application.</div>
+              </div>
+            </div>
+            <div class="feature">
+              <svg width="18" height="18" viewBox="0 0 24 24" fill="none"><path d="M20 6L9 17l-5-5" stroke="var(--ok)" stroke-width="2" stroke-linecap="round"/></svg>
+              <div>
+                <strong>Curated Job Feed</strong>
+                <div class="sub">Rank roles by your profile and highlight the best matches.</div>
+              </div>
+            </div>
+            <div class="feature">
+              <svg width="18" height="18" viewBox="0 0 24 24" fill="none"><path d="M20 6L9 17l-5-5" stroke="var(--ok)" stroke-width="2" stroke-linecap="round"/></svg>
+              <div>
+                <strong>Application Tracking</strong>
+                <div class="sub">Keep notes, plan follow-ups, and stay on top of your pipeline.</div>
+              </div>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <section class="section" id="services">
+      <h2>Services</h2>
+      <p class="sub">Everything a professional landing page should cover—clear offerings, outcomes, and proof.</p>
+      <div class="grid cols-3">
+        <div class="card service">
+          <div class="icon">✦</div>
+          <h3>Resume Makeover</h3>
+          <p>Refresh structure and visuals, optimize for ATS, and present a compelling brand story.</p>
+          <ul>
+            <li>Headline and summary refinement</li>
+            <li>Keyword alignment for role/industry</li>
+            <li>Modern visual hierarchy</li>
+          </ul>
+        </div>
+        <div class="card service">
+          <div class="icon">⚑</div>
+          <h3>Tailored Variants</h3>
+          <p>Create polished variants per company or role—overlay headings, swap key sections, and export PDFs.</p>
+          <ul>
+            <li>Quick heading overlays</li>
+            <li>Role-specific highlights</li>
+            <li>Batch generation on demand</li>
+          </ul>
+        </div>
+        <div class="card service">
+          <div class="icon">☌</div>
+          <h3>Job Intelligence</h3>
+          <p>Curate and rank roles by fit, identify missing skills, and generate cover letters that resonate.</p>
+          <ul>
+            <li>Profile-aware ranking</li>
+            <li>Explain-why insights</li>
+            <li>Smart cover letters</li>
+          </ul>
+        </div>
+      </div>
+    </section>
+
+    <section class="section" id="features">
+      <h2>Features</h2>
+      <div class="grid cols-2">
+        <div class="card">
+          <h3>Designed for results</h3>
+          <p class="sub">Responsive layout, fast, and accessible. No bloated frameworks—just clean, modern HTML/CSS.</p>
+          <ul>
+            <li>Lean performance with CSS Grid/Flexbox</li>
+            <li>Dark, elegant aesthetic with soft lighting</li>
+            <li>Accessible color contrast and semantics</li>
+          </ul>
+        </div>
+        <div class="card">
+          <h3>Professional content structure</h3>
+          <p class="sub">Hero, services, features, process, testimonials, pricing, FAQ, and contact—all the essentials.</p>
+          <ul>
+            <li>Clear CTAs at top and bottom</li>
+            <li>Trust elements and social proof</li>
+            <li>Sticky navigation with anchors</li>
+          </ul>
+        </div>
+      </div>
+    </section>
+
+    <section class="section" id="process">
+      <h2>Process</h2>
+      <div class="grid cols-3">
+        <div class="card"><strong>1 • Discover</strong><p class="sub">Share goals, target roles, and existing materials.</p></div>
+        <div class="card"><strong>2 • Craft</strong><p class="sub">We tailor content, design, and variants.</p></div>
+        <div class="card"><strong>3 • Apply</strong><p class="sub">We help prioritize and track applications.</p></div>
+      </div>
+    </section>
+
+    <section class="section testimonials">
+      <h2>Testimonials</h2>
+      <div class="grid cols-3">
+        <div class="card">
+          <div class="quote">“The tailored variants helped me land interviews twice as fast.”</div>
+          <div style="display:flex;align-items:center;gap:10px;margin-top:10px"><div class="avatar"></div><div><strong>Alex</strong><div class="sub">Backend Engineer</div></div></div>
+        </div>
+        <div class="card">
+          <div class="quote">“Loved the clean design and the insightful job feed.”</div>
+          <div style="display:flex;align-items:center;gap:10px;margin-top:10px"><div class="avatar"></div><div><strong>Sara</strong><div class="sub">Data Scientist</div></div></div>
+        </div>
+        <div class="card">
+          <div class="quote">“Clear process, great communication, and polished results.”</div>
+          <div style="display:flex;align-items:center;gap:10px;margin-top:10px"><div class="avatar"></div><div><strong>Martin</strong><div class="sub">Full-Stack Developer</div></div></div>
+        </div>
+      </div>
+    </section>
+
+    <section class="section pricing" id="pricing">
+      <h2>Pricing</h2>
+      <div class="grid cols-3">
+        <div class="card">
+          <h3>Starter</h3>
+          <div class="price">$149</div>
+          <p class="sub">Resume refresh + 1 variant</p>
+          <ul>
+            <li>ATS-ready structure</li>
+            <li>Heading overlay</li>
+            <li>One tailored variant</li>
+          </ul>
+        </div>
+        <div class="card">
+          <h3>Pro</h3>
+          <div class="price">$299</div>
+          <p class="sub">Full makeover + 3 variants</p>
+          <ul>
+            <li>Complete redesign</li>
+            <li>Three targeted variants</li>
+            <li>Job feed setup</li>
+          </ul>
+        </div>
+        <div class="card">
+          <h3>Team</h3>
+          <div class="price">Custom</div>
+          <p class="sub">For groups or cohorts</p>
+          <ul>
+            <li>Batch tailoring</li>
+            <li>Training & templates</li>
+            <li>Priority support</li>
+          </ul>
+        </div>
+      </div>
+    </section>
+
+    <section class="section faq" id="faq">
+      <h2>FAQ</h2>
+      <div class="grid cols-2">
+        <details><summary>Do you use AI?</summary><p>Yes—responsibly. We combine human judgment with AI for speed and consistency.</p></details>
+        <details><summary>Can you tailor for multiple roles?</summary><p>Absolutely. We create variants optimized for each target role.</p></details>
+        <details><summary>How fast is delivery?</summary><p>Starter in 2–3 days; Pro in under a week. Rush available.</p></details>
+        <details><summary>Do you provide application tracking?</summary><p>We include a simple tracker and guidance on follow-ups.</p></details>
+      </div>
+    </section>
+
+    <section class="section" id="contact">
+      <h2>Contact</h2>
+      <div class="grid cols-2">
+        <form class="card" onsubmit="return contactSubmit(event)">
+          <label>Name<br/><input type="text" name="name" required style="width:100%;padding:10px;border-radius:10px;border:1px solid rgba(255,255,255,0.12);background:var(--surface);color:var(--text)"></label>
+          <br/>
+          <label>Email<br/><input type="email" name="email" required style="width:100%;padding:10px;border-radius:10px;border:1px solid rgba(255,255,255,0.12);background:var(--surface);color:var(--text)"></label>
+          <br/>
+          <label>Message<br/><textarea name="message" rows="5" required style="width:100%;padding:10px;border-radius:10px;border:1px solid rgba(255,255,255,0.12);background:var(--surface);color:var(--text)"></textarea></label>
+          <br/>
+          <button class="button primary" type="submit">Send</button>
+          <p class="notice" id="contactStatus"></p>
+        </form>
+        <div class="card">
+          <h3>Let’s build your career story</h3>
+          <p class="sub">Prefer email? <a href="mailto:hello@example.com?subject=JobCageAI%20Services">hello@example.com</a></p>
+          <p class="sub">Developers: <a href="/preview.html">backend preview</a></p>
+          <div class="social">
+            <a href="#" title="LinkedIn">🔗</a>
+            <a href="#" title="GitHub">💻</a>
+            <a href="#" title="Twitter">🐦</a>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <footer class="footer">
+      <div class="footer-inner">
+        <div>
+          <div class="brand"><div class="logo"></div><div>JobCageAI</div></div>
+          <p class="notice">© 2025 JobCageAI. All rights reserved.</p>
+        </div>
+        <div>
+          <strong>Company</strong>
+          <ul>
+            <li><a href="#services">Services</a></li>
+            <li><a href="#features">Features</a></li>
+            <li><a href="#process">Process</a></li>
+            <li><a href="#pricing">Pricing</a></li>
+          </ul>
+        </div>
+        <div>
+          <strong>Help</strong>
+          <ul>
+            <li><a href="#faq">FAQ</a></li>
+            <li><a href="#contact">Contact</a></li>
+            <li><a href="/preview.html">Preview</a></li>
+          </ul>
+        </div>
+      </div>
+    </footer>
+
+    <a class="top" href="#">↑ Top</a>
+
+    <script>
+      function contactSubmit(e){
+        e.preventDefault();
+        const f = e.target;
+        const name = f.name.value.trim();
+        const email = f.email.value.trim();
+        const msg = f.message.value.trim();
+        const el = document.getElementById('contactStatus');
+        if(!name || !email || !msg){ el.textContent = 'Please fill all fields.'; return false; }
+        // Basic technologies: use mailto fallback
+        const mail = `mailto:hello@example.com?subject=Inquiry%20from%20${encodeURIComponent(name)}&body=${encodeURIComponent(msg + '\n\nEmail: ' + email)}`;
+        window.location.href = mail;
+        el.textContent = 'Opening your email client...';
+        return false;
+      }
+    </script>
+  </body>
+</html>
